@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Team"
+  short_description: "按项目需求安排分工，跟踪任务授权、独立审查和集成交接"
+  default_prompt: "用 $project-team 帮我安排这个项目的分工，先给出只读预览。"
