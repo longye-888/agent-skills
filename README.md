@@ -14,6 +14,12 @@
 
 Project Team 默认采用交稿模式。安装 Skill 不会自动安装 Git 或 Codex 钩子。启用前请阅读[使用说明](project-team/README.md)。
 
+## 技术交流
+
+如果你在使用中遇到问题，或想交流 Skill 开发经验，欢迎用微信扫码加我好友。
+
+<img src=".github/assets/wechat.jpg" alt="微信好友二维码" width="280">
+
 ## 许可证
 
 [MIT](LICENSE)
